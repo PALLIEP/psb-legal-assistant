@@ -1,0 +1,27 @@
+services:
+  assistant:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      ASSISTANT_MODE: ${ASSISTANT_MODE:-offline}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      BASE_URL: ${BASE_URL:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      GEN_MODEL: ${GEN_MODEL:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-}
+      EMBEDDER_API_KEY: ${EMBEDDER_API_KEY:-}
+      RERANKER_API_KEY: ${RERANKER_API_KEY:-}
+      EMB_MODEL: ${EMB_MODEL:-baai/bge-m3}
+      RERANKER_MODEL: ${RERANKER_MODEL:-}
+      TOP_K: ${TOP_K:-6}
+      RERANKER_TOP_N: ${RERANKER_TOP_N:-5}
+      CHUNKER: ${CHUNKER:-common}
+      USE_EMBEDDINGS: ${USE_EMBEDDINGS:-1}
+      USE_RERANKER: ${USE_RERANKER:-1}
+      MAX_WORKERS: ${MAX_WORKERS:-2}
+      MAX_TOKENS: ${MAX_TOKENS:-1024}
+      TEMPERATURE: ${TEMPERATURE:-0}

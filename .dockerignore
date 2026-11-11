@@ -1,0 +1,7 @@
+.env
+reports
+tests
+__pycache__
+*.zip
+!data/knowledge-base.zip
+data/demo_*.csv
